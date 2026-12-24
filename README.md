@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Q-TRAC: 500-node Quantum Trust-Aware IoT Routing Prototype
 
 ## What is included
@@ -57,3 +58,6 @@ The dashboard includes an executive overview, node trust explorer, route compari
 
 ### Enhanced research figures
 All 16 figures are regenerated at 320 DPI with a consistent publication-style visual theme, clearer annotations, improved typography, highlighted key values, and more informative heatmaps. Run `python generate_all_15_figures.py` to regenerate them.
+=======
+# Quantum_TRAC
+>>>>>>> origin/main
